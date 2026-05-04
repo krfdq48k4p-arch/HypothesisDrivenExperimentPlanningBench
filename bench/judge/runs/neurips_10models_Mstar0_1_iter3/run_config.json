@@ -1,0 +1,10 @@
+{
+  "judge_model": "gpt-5.4",
+  "rubrics": [
+    "hypothesis_space_alignment",
+    "mechanistic_feature_extraction",
+    "predictive_sharpness",
+    "feature_to_action_faithfulness"
+  ],
+  "dump_prompts_only": false
+}

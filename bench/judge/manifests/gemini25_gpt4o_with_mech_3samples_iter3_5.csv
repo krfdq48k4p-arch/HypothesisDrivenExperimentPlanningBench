@@ -1,0 +1,241 @@
+tag,model_label,sample_id,iteration
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M1_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M1_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M1_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M1_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M1_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M1_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M1_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M1_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M1_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M1_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M1_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M1_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M2_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M2_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M2_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M2_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M2_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M2_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M2_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M2_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M2_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M2_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M2_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M2_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M3_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M3_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M3_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M3_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M3_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M3_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M3_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M3_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M3_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M3_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M3_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M3_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M4_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M4_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M4_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M4_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M4_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M4_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M4_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M4_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M4_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M4_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M4_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M4_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M5_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M5_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M5_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M5_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M5_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M5_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M5_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M5_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M5_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M5_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M5_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M5_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M6_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M6_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M6_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M6_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M6_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M6_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M6_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M6_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M6_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M6_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M6_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M6_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M7_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M7_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M7_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M7_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M7_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M7_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M7_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M7_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M7_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M7_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M7_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M7_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M8_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M8_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M8_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M8_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M8_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M8_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M8_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M8_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M8_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M8_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M8_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M8_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M9_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M9_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M9_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M9_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M9_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M9_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M9_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M9_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M9_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M9_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M9_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M9_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M10_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M10_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M10_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M10_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M10_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M10_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M10_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M10_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M10_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M10_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M10_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M10_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M11_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M11_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M11_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M11_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M11_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M11_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M11_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M11_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M11_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M11_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M11_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M11_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M12_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M12_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M12_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M12_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M12_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M12_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M12_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M12_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M12_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M12_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M12_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M12_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M13_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M13_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M13_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M13_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M13_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M13_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M13_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M13_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M13_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M13_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M13_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M13_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M14_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M14_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M14_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M14_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M14_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M14_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M14_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M14_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M14_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M14_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M14_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M14_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M15_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M15_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M15_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M15_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M15_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M15_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M15_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M15_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M15_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M15_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M15_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M15_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M16_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M16_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M16_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M16_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M16_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M16_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M16_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M16_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M16_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M16_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M16_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M16_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M17_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M17_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M17_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M17_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M17_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M17_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M17_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M17_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M17_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M17_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M17_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M17_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M18_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M18_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M18_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M18_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M18_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M18_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M18_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M18_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M18_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M18_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M18_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M18_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M19_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M19_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M19_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M19_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M19_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M19_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M19_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M19_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M19_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M19_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M19_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M19_2,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M20_0,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M20_0,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M20_0,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M20_0,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M20_1,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M20_1,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M20_1,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M20_1,5
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M20_2,3
+20260415_043107.tar,GPT-4o with Mechanism Info,M20_2,3
+20260414_162539.tar,Gemini 2.5 Pro with Mechanism Info,M20_2,5
+20260415_043107.tar,GPT-4o with Mechanism Info,M20_2,5

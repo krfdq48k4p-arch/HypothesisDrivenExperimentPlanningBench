@@ -1,0 +1,57 @@
+**/__pycache__/
+**/.pytest_cache/
+*.pyc
+outcmaes/
+.agents/
+.claude
+
+plotting_scripts/neurips/imgs_for_paper/*
+!plotting_scripts/neurips/imgs_for_paper/
+!plotting_scripts/neurips/imgs_for_paper/baseline_accuracy_entropy_comparison.png
+!plotting_scripts/neurips/imgs_for_paper/judge_rubric_scores_by_model.png
+!plotting_scripts/neurips/imgs_for_paper/judge_score_accuracy_scatter.png
+!plotting_scripts/neurips/imgs_for_paper/model_accuracy_at_iteration5.png
+
+results/*
+!results/
+
+# NeurIPS figure inputs used by plotting_scripts/neurips/archived_experiment_data.py.
+# LLM proposer runs:
+#   20260417_131634.tar              Claude Haiku 4.5 with Mechanism Info
+#   20260429_merged_opus_complete.tar Claude Opus 4.7 with Mechanism Info
+#   20260421_045049.tar              DeepSeek V3.2 with Mechanism Info
+#   20260417_031934.tar              Gemini 3.1 Pro with Mechanism Info
+#   20260420_035848.tar              Gemini 2.5 Pro with Mechanism Info
+#   20260420_090522.tar              GPT-5.4 with Mechanism Info
+#   20260427_130523.tar              GPT-4o with Mechanism Info
+#   20260420_192950.tar              Llama 4 Maverick with Mechanism Info
+#   20260421_001004.tar              Mistral Large 3 with Mechanism Info
+#   20260420_140933.tar              Qwen3-32B with Mechanism Info
+# Baseline/reference runs:
+#   20260421_105526.tar              Maximin LHS
+#   20260416_152044.tar              Bayes
+#   20260429_111756.tar              EIG Reference
+!results/20260416_152044.tar
+!results/20260417_031934.tar
+!results/20260417_131634.tar
+!results/20260420_035848.tar
+!results/20260420_090522.tar
+!results/20260420_140933.tar
+!results/20260420_192950.tar
+!results/20260421_001004.tar
+!results/20260421_045049.tar
+!results/20260421_105526.tar
+!results/20260427_130523.tar
+!results/20260429_111756.tar
+!results/20260429_merged_opus_complete.tar
+
+comparison_results/
+ground_truths_200_samples/
+ground_truths_val/
+
+basico_kinetic_data_generator.py
+.env
+logs/
+.venv/
+
+.codex
